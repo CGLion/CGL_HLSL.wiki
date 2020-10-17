@@ -68,5 +68,6 @@ return 0;
 Quicker way to do 3, 4:
 Copy the Blueprint code here:
 [https://github.com/CGLion/CGL_HLSL/blob/master/UE4/cgl_ue4_ppm_cyber_enhance_nodes_setup.txt](https://github.com/CGLion/CGL_HLSL/blob/master/UE4/cgl_ue4_ppm_cyber_enhance_nodes_setup.txt)
+
 Ans paste it into the material to generate the needed nodes setup.
 
