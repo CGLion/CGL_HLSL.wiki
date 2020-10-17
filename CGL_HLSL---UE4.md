@@ -1,0 +1,36 @@
+**cgl_ue4_ppm_cyber_enhance.usf**
+
+CG-Lion Cyber-Enhancement shader for Unreal Engine 4
+written by Oded Erell (c)2020
+cgl_ppm_cyber_enhance is an HLSL custom node for UE4
+designed to be used within a Post Process Material
+
+**UE4 custom node input parameters:**
+
+**Shading system inputs:**
+**ColorIn**: Input pixel color - UE4 SceneTexture node set to PostProcessInput0
+**Coords**: UV coordinates of the image plane - UE4 TexCoords node set to cjannel 0
+**Time**: Game time input - UE4 Time node
+
+**Custom shader inputs:**
+These parameters control the design and state of the effect,
+And should be either defined as prameters to be set in a UE4 material instance,
+or connected to paramers in a UE4 Parameter Collection for dynamic cotrol via C++ or Blueprint
+**Factor**: Distortion factor 0.0 - 1.0 value used to control the magnification effect
+**Size**: Distortion size as a 0.0 - 1.0 percent of the screen plane
+**Magnification**: The amount of magnification at the main effect area
+**ColorGraphics**: The color of the magnify effect graphics
+**ColorMult**: Color multiplier for the magnified area color - white is neutral
+**ColorDesat**: The amount at which the magnified area color is desaturated - 0.0 - 1.0
+**AnimSpeedMin**: Rotation animation speed at Factor 0.0
+**AnimSpeedMax**: Rotation animation speed at Factor 1.0
+
+**Variables read from the wrapping UE4 HLSL shader:**
+**View**
+
+**Functions called from the wrapping UE4 HLSL shader:**
+**GetDefaultSceneTextureUV**
+SceneTextureLookup
+
+**Notes:**
+The magnification only works correctly in full-screen view mode.
