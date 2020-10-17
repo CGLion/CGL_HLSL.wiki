@@ -55,3 +55,18 @@ SceneTextureLookup
 **Notes:**
 
 The magnification only works correctly in full-screen view mode.
+
+**Usage**
+1. Copy the shader file to the Engine/Shaders folder in the Unreal Engine Installation Folder.
+2. Create a Post Process material.
+3. Create a custom node including this shader:
+#include "/Engine/cgl_ue4_ppm_cyber_enhance.usf"
+return 0;
+4. Add the needed inputs to to the custom node (see list above)
+5. Connect the custom node to the Emissive_Color input of the material.
+
+Quicker way to do 3, 4:
+Copy the Blueprint code here:
+[https://github.com/CGLion/CGL_HLSL/blob/master/UE4/cgl_ue4_ppm_cyber_enhance_nodes_setup.txt](https://github.com/CGLion/CGL_HLSL/blob/master/UE4/cgl_ue4_ppm_cyber_enhance_nodes_setup.txt)
+Ans paste it into the material to generate the needed nodes setup.
+
