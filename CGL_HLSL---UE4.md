@@ -8,8 +8,11 @@ designed to be used within a Post Process Material
 **UE4 custom node input parameters:**
 
 **Shading system inputs:**
+
 **ColorIn**: Input pixel color - UE4 SceneTexture node set to PostProcessInput0
+
 **Coords**: UV coordinates of the image plane - UE4 TexCoords node set to channel 0
+
 **Time**: Game time input - UE4 Time node
 
 **Custom shader inputs:**
