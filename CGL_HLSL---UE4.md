@@ -9,6 +9,8 @@ written by Oded Erell (c)2020
 
 [Video demo of the shader](https://vimeo.com/465493188)
 
+[More info on the CG-Lion website](https://cg-lion.com/2020/10/18/freebie-cyber-enhancement-shader-for-ue4/)
+
 **UE4 custom node input parameters:**
 
 **Shading system inputs:**
