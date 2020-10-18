@@ -5,7 +5,7 @@
 CG-Lion Cyber-Enhancement shader for Unreal Engine 4
 written by Oded Erell (c)2020
 
-**cgl_ppm_cyber_enhance** is an HLSL custom node for **Unreal Engine 4** designed to be used within a Post Process Material to produce a customizable cyber-style magnification effect for game development.
+**cgl_ppm_cyber_enhance** is an HLSL custom node for **Unreal Engine 4** designed to be used within a **Post Process Material** to produce a customizable cyber-style magnification effect for game development.
 
 [Video demo of the shader](https://vimeo.com/465493188)
 
