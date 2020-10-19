@@ -26,7 +26,7 @@ written by Oded Erell (c)2020
 
 These parameters control the design and state of the effect,
 And should be either defined as prameters to be set in a UE4 material instance,
-or connected to paramers in a UE4 Parameter Collection for dynamic cotrol via C++ or Blueprint
+or connected to parameters in a UE4 Material Parameter Collection for dynamic control via C++ or Blueprint
 
 **Factor**: Distortion factor 0.0 - 1.0 value used to control the magnification effect
 
@@ -71,7 +71,7 @@ The magnification only works correctly in full-screen view mode.
 return 0;
 4. Add the needed inputs to to the custom node (see list above)
 5. Connect the custom node to the Emissive_Color input of the material.
-6. To control the effect dynamically, Create a Parameter Collection with suitable parameters, connect them to the node's inputs, update them during game-play via Blueprint.
+6. To control the effect dynamically, Create a Material Parameter Collection with suitable parameters, connect them to the node's inputs, update them during game-play via Blueprint.
 
 Quicker way to do 3, 4:
 Copy the Blueprint code here:
