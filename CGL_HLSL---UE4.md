@@ -62,6 +62,7 @@ SceneTextureLookup
 
 The magnification only works correctly in full-screen view mode.
 
+
 **Usage**
 1. Copy the shader file to the Engine/Shaders folder in the Unreal Engine Installation Folder.
 2. Create a Post Process material.
@@ -70,6 +71,7 @@ The magnification only works correctly in full-screen view mode.
 return 0;
 4. Add the needed inputs to to the custom node (see list above)
 5. Connect the custom node to the Emissive_Color input of the material.
+6. To control the effect dynamically, Create a Parameter Collection with suitable parameters, connect them to the node's inputs, update them during game-play via Blueprint.
 
 Quicker way to do 3, 4:
 Copy the Blueprint code here:
