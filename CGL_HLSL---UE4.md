@@ -77,6 +77,6 @@ Copy the Blueprint code here:
 
 Ans paste it into the material to generate the needed nodes setup.
 
-![](https://cg-lion.com/wp-content/uploads/2020/10/cgl_ue4_ppm_cyber_enhance_0.jpg)
+![](https://cg-lion.com/wp-content/uploads/2020/10/cgl_ue4_ppm_cyber_enhance_0-1.jpg)
 
-![](https://cg-lion.com/wp-content/uploads/2020/10/cgl_ue4_ppm_cyber_enhance_1.jpg)
+![](https://cg-lion.com/wp-content/uploads/2020/10/cgl_ue4_ppm_cyber_enhance_1-1.jpg)
